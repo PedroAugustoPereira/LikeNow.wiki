@@ -1,4 +1,4 @@
-# Wiki - Projeto de Hackatona de Engenharia de Software
+# Wiki - Lino
 
 ### Desafio: Como TI pode tornar o feedback para equipes atrativo?
 
