@@ -89,7 +89,9 @@ Funcionalidades principais:
 ### Passos Básicos
 
 1. Clone o repositório.
-2. Configure as variáveis de ambiente.
+2. Configure as variáveis de ambiente (.ENV).
+    - Backend: DATABASE_URL=<coloque aqui o endereço do seu Banco de Dados> OPENAI_API_KEY=<coloque sua openAI key> PROMPT=<coloque aqui o prompt final a ser enviado junto da transcrição resumida> SLACK_BOT_TOKEN=<coloque aqui o token de conexão com o BOT do Slack>
+    - Frontend: NEXT_PUBLIC_OPENAI_API_KEY=<coloque sua openAI key> NEXT_PUBLIC_API_URL=<coloque aqui o endereço do servidor de backend>
 3. Suba o banco de dados com Docker.
 4. Instale as dependências do Frontend e Backend.
 5. Execute o Backend.
@@ -110,10 +112,3 @@ Funcionalidades principais:
 | **Lucas Pinheiro**       | Desenvolvimento da integração da API com a OpenAI e suporte no planejamento do projeto |
 
 ---
-
-## Próximos Passos
-
-- [ ] Completar documentação de execução.
-- [ ] Criar diagramas técnicos.
-- [ ] Definir fluxos de deploy.
-- [ ] Adicionar prints e exemplos.
