@@ -1,5 +1,7 @@
 # Wiki - Projeto de Hackatona de Engenharia de Software
 
+### Desafio: Como TI pode tornar o feedback para equipes atrativo?
+
 ## Visão Geral
 
 Aplicação Facilitadora de Feedbacks com uso de Inteligência Artificial (IA) para mediação da conversa entre liderado e líder.
