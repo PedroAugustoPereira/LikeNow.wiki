@@ -10,7 +10,7 @@ Funcionalidades principais:
 - Bot de mensagens no Slack para interação.
 - Sistema web para gerenciamento e visualização de feedbacks.
 
-![](![image](https://github.com/user-attachments/assets/3448010e-c1ac-4d9b-96a4-d080011dff54))
+![](https://raw.githubusercontent.com/PedroAugustoPereira/LikeNow/refs/heads/main/wikiImages/1.jpeg)
 
 ---
 
@@ -23,7 +23,7 @@ Funcionalidades principais:
   - Interface amigável para usuários.
   - Branding visual e experiência do usuário.
 
-![Insira aqui um print da interface ou do protótipo](./imagens/frontend.png)
+![](https://raw.githubusercontent.com/PedroAugustoPereira/LikeNow/refs/heads/main/wikiImages/2.jpeg)
 
 ---
 
@@ -35,7 +35,7 @@ Funcionalidades principais:
   - Integração com APIs externas.
   - Comunicação com o banco de dados.
 
-![Insira aqui um diagrama da arquitetura do backend](./imagens/backend-arquitetura.png)
+![](https://raw.githubusercontent.com/PedroAugustoPereira/LikeNow/refs/heads/main/wikiImages/5.jpg)
 
 ---
 
@@ -43,15 +43,13 @@ Funcionalidades principais:
 - **PostgreSQL** rodando em **container Docker**.
 - Responsável pelo armazenamento de dados estruturados da aplicação.
 
-![Insira aqui um diagrama de entidades (MER)](./imagens/mer.png)
+![](https://raw.githubusercontent.com/PedroAugustoPereira/LikeNow/refs/heads/main/wikiImages/3.jpeg)
 
 ---
 
 ### Integrações Externas
 - **API da OpenAI**: Utilização do modelo **GPT-4** para suporte à mediação inteligente das conversas.
 - **Bot no Slack**: Facilita a comunicação e coleta de feedbacks diretamente na plataforma de mensagens.
-
-![Insira aqui um diagrama de integração](./imagens/integracoes.png)
 
 ---
 
@@ -61,7 +59,7 @@ Funcionalidades principais:
 - **Transcrição automática** de áudio.
 - **Conversão de texto para fala** para acessibilidade e personalização da comunicação.
 
-![Insira aqui um exemplo de transcrição ou resposta da IA](./imagens/exemplo-ia.png)
+![](https://raw.githubusercontent.com/PedroAugustoPereira/LikeNow/refs/heads/main/wikiImages/4.jpeg)
 
 ---
 
