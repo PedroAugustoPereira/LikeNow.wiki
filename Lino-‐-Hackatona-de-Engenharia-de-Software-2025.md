@@ -117,3 +117,10 @@ Funcionalidades principais:
 | **Lucas Pinheiro**       | Desenvolvimento da integração da API com a OpenAI e suporte no planejamento do projeto |
 
 ---
+
+## Considerações Finais
+1. Matheus Kur: Tive minha primeira experiência com Prisma ORM, Banco de Dados Postgres e com a Linguagem Typescript. Embora desafiador, foi um bom aprendizado.
+2. Francisco Rotilli: Embora conhecesse o básico sobre React, foi um projeto bastante desafiador, ainda mais por ser a primeira experiência com Typescript.
+3. Lucas Pinheiro: Considero um excelente aprendizado obtido sobre a estrutura, arquitetura e desenvolvimento prático de um projeto, além da engenharia de prompts utilizada para desenvolvimento da API.
+4. Gabriel Teiga: Sobretudo a integração com Slack, tanto com envio de mensagens quanto com áudio.
+5. Pedro Pereira: Integração com a API da OpenAI, com utilização de áudios na API e a manipulação de Streams de memória para ser possível enviá-lo através do Slack.
