@@ -91,7 +91,7 @@ Funcionalidades principais:
         - NEXT_PUBLIC_API_URL=<coloque aqui o endereço do servidor de Back-end>
 3. Suba o banco de dados com Docker.
     - Vá com o terminal à pasta raiz do Back-end do projeto
-    - Exeutar <docker-compose up>
+    - Executar <docker-compose up>
 4. Instale as dependências do Front-end e Back-end.
     - Execute em cada uma das pastas raízes do Front-end e Back-end o comando: <npm install>
 5. Execute o Back-end.
