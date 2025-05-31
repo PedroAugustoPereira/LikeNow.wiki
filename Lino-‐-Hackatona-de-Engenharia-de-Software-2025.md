@@ -83,24 +83,24 @@ Funcionalidades principais:
 2. Configure as variáveis de ambiente (.ENV).
     - Back-end: 
         - DATABASE_URL=<coloque aqui o endereço do seu Banco de Dados> 
-        - OPENAI_API_KEY=<coloque sua openAI key> 
+        - OPENAI_API_KEY=<coloque aqui sua openAI key> 
         - PROMPT=<coloque aqui o prompt final a ser enviado junto da transcrição resumida> 
         - SLACK_BOT_TOKEN=<coloque aqui o token de conexão com o BOT do Slack>
     - Front-end: 
-        - NEXT_PUBLIC_OPENAI_API_KEY=<coloque aqui sua openAI key> 
+        - NEXT_PUBLIC_OPENAI_API_KEY=<coloque aqui sua openAI key>
         - NEXT_PUBLIC_API_URL=<coloque aqui o endereço do servidor de Back-end>
 3. Suba o banco de dados com Docker.
     - Vá com o terminal à pasta raiz do Back-end do projeto
-    - Executar <docker-compose up>
+    - Executar `docker-compose up`
 4. Instale as dependências do Front-end e Back-end.
-    - Execute em cada uma das pastas raízes do Front-end e Back-end o comando: <npm install>
+    - Execute em cada uma das pastas raízes do Front-end e Back-end o comando: `npm install`
 5. Execute o Back-end.
     - Vá com o terminal à parta raiz do Back-end do projeto
-    - Execute <npx prisma migrate dev>
-    - Execute <npm run start:dev>
+    - Execute `npx prisma migrate dev`
+    - Execute `npm run start:dev`
 6. Execute o Front-end.
     - Vá com o terminal à parta raiz do Front-end do projeto
-    - Execute <npm run dev>
+    - Execute `npm run dev`
 7. Configure e execute o Bot no Slack.
 
 ---
