@@ -85,10 +85,11 @@ Funcionalidades principais:
 2. Configure as variáveis de ambiente (.ENV).
     - Back-end: 
         - DATABASE_URL=<coloque aqui o endereço do seu Banco de Dados> 
-        - OPENAI_API_KEY=<coloque sua openAI key> PROMPT=<coloque aqui o prompt final a ser enviado junto da transcrição resumida> 
+        - OPENAI_API_KEY=<coloque sua openAI key> 
+        - PROMPT=<coloque aqui o prompt final a ser enviado junto da transcrição resumida> 
         - SLACK_BOT_TOKEN=<coloque aqui o token de conexão com o BOT do Slack>
     - Front-end: 
-        - NEXT_PUBLIC_OPENAI_API_KEY=<coloque sua openAI key> 
+        - NEXT_PUBLIC_OPENAI_API_KEY=<coloque aqui sua openAI key> 
         - NEXT_PUBLIC_API_URL=<coloque aqui o endereço do servidor de Back-end>
 3. Suba o banco de dados com Docker.
     - Vá com o terminal à pasta raiz do Back-end do projeto
