@@ -49,14 +49,9 @@ Funcionalidades principais:
 
 ---
 
-### Integrações Externas
+### Integrações Externas e Funcionalidades de IA
 - **API da OpenAI**: Utilização do modelo **GPT-4** para suporte à mediação inteligente das conversas.
 - **Bot no Slack**: Facilita a comunicação e coleta de feedbacks diretamente na plataforma de mensagens.
-
----
-
-## Funcionalidades de IA
-
 - **Mediação de conversas** com análise e sugestões baseadas em IA.
 - **Transcrição automática** de áudio.
 - **Conversão de texto para fala** para acessibilidade e personalização da comunicação.
