@@ -1,5 +1,3 @@
-# Wiki - Lino
-
 ### Desafio: Como TI pode tornar o feedback para equipes atrativo?
 
 ## Visão Geral
