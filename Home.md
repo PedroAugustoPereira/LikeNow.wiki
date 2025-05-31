@@ -73,8 +73,6 @@ Funcionalidades principais:
 
 ## Como Executar o Projeto
 
-> ⚠️ **Instruções detalhadas serão adicionadas posteriormente.**
-
 ### Pré-requisitos
 - Node.js
 - Docker e Docker Compose
