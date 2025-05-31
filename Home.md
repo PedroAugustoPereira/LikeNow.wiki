@@ -18,7 +18,7 @@ Funcionalidades principais:
 
 ## Tecnologias Utilizadas
 
-### Frontend
+### Front-end
 - **Linguagem:** TypeScript
 - **Frameworks:** Next.js, React
 - **Responsabilidades:**
@@ -29,7 +29,7 @@ Funcionalidades principais:
 
 ---
 
-### Backend
+### Back-end
 - **Linguagem:** TypeScript
 - **Framework:** NestJS
 - **Responsabilidades:**
@@ -67,12 +67,12 @@ Funcionalidades principais:
 
 ## Estrutura do Projeto
 
-/frontend
-/backend
+/Front-end
+/Back-end
 /docker
 /docs
 
-> Estrutura modular para facilitar o desenvolvimento paralelo entre as equipes de frontend, backend e infraestrutura.
+> Estrutura modular para facilitar o desenvolvimento paralelo entre as equipes de Front-end, Back-end e infraestrutura.
 
 ---
 
@@ -90,12 +90,20 @@ Funcionalidades principais:
 
 1. Clone o repositório.
 2. Configure as variáveis de ambiente (.ENV).
-    - Backend: DATABASE_URL=<coloque aqui o endereço do seu Banco de Dados> OPENAI_API_KEY=<coloque sua openAI key> PROMPT=<coloque aqui o prompt final a ser enviado junto da transcrição resumida> SLACK_BOT_TOKEN=<coloque aqui o token de conexão com o BOT do Slack>
-    - Frontend: NEXT_PUBLIC_OPENAI_API_KEY=<coloque sua openAI key> NEXT_PUBLIC_API_URL=<coloque aqui o endereço do servidor de backend>
+    - Back-end: DATABASE_URL=<coloque aqui o endereço do seu Banco de Dados> OPENAI_API_KEY=<coloque sua openAI key> PROMPT=<coloque aqui o prompt final a ser enviado junto da transcrição resumida> SLACK_BOT_TOKEN=<coloque aqui o token de conexão com o BOT do Slack>
+    - Front-end: NEXT_PUBLIC_OPENAI_API_KEY=<coloque sua openAI key> NEXT_PUBLIC_API_URL=<coloque aqui o endereço do servidor de Back-end>
 3. Suba o banco de dados com Docker.
-4. Instale as dependências do Frontend e Backend.
-5. Execute o Backend.
-6. Execute o Frontend.
+    - Vá com o terminal à pasta raiz do Back-end do projeto
+    - Exeutar <docker-compose up>
+4. Instale as dependências do Front-end e Back-end.
+    - Execute em cada uma das pastas raízes do Front-end e Back-end o comando: <npm install>
+5. Execute o Back-end.
+    - Vá com o terminal à parta raiz do Back-end do projeto
+    - Execute <npx prisma migrate dev>
+    - Execute <npm run start:dev>
+6. Execute o Front-end.
+    - Vá com o terminal à parta raiz do Front-end do projeto
+    - Execute <npm run dev>
 7. Configure e execute o Bot no Slack.
 
 ---
@@ -104,11 +112,11 @@ Funcionalidades principais:
 
 | Nome                     | Função |
 | ------------------------ | ------------------------------------------------------------ |
-| **Matheus Kur**          | Suporte no desenvolvimento do Backend e planejamento do projeto |
-| **Pedro Augusto Pereira**| Desenvolvimento do Backend, comunicação com APIs, contêiner Docker e planejamento do projeto |
+| **Matheus Kur**          | Suporte no desenvolvimento do Back-end e planejamento do projeto |
+| **Pedro Augusto Pereira**| Desenvolvimento do Back-end, comunicação com APIs, contêiner Docker e planejamento do projeto |
 | **Gabriel Teiga**        | Desenvolvimento da integração com Slack, liderança do grupo no planejamento do projeto |
-| **Igor Marcel**          | Planejamento e desenvolvimento do Frontend e branding visual do projeto |
-| **Francisco Rotilli**    | Suporte no desenvolvimento do Frontend e planejamento do projeto |
+| **Igor Marcel**          | Planejamento e desenvolvimento do Front-end e branding visual do projeto |
+| **Francisco Rotilli**    | Suporte no desenvolvimento do Front-end e planejamento do projeto |
 | **Lucas Pinheiro**       | Desenvolvimento da integração da API com a OpenAI e suporte no planejamento do projeto |
 
 ---
