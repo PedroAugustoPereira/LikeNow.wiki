@@ -67,3 +67,53 @@ Funcionalidades principais:
 
 ## Estrutura do Projeto
 
+/frontend
+/backend
+/docker
+/docs
+
+> Estrutura modular para facilitar o desenvolvimento paralelo entre as equipes de frontend, backend e infraestrutura.
+
+---
+
+## Como Executar o Projeto
+
+> ⚠️ **Instruções detalhadas serão adicionadas posteriormente.**
+
+### Pré-requisitos
+- Node.js
+- Docker e Docker Compose
+- Chaves de API da OpenAI
+- Conta no Slack com permissões para criar um Bot
+
+### Passos Básicos
+
+1. Clone o repositório.
+2. Configure as variáveis de ambiente.
+3. Suba o banco de dados com Docker.
+4. Instale as dependências do Frontend e Backend.
+5. Execute o Backend.
+6. Execute o Frontend.
+7. Configure e execute o Bot no Slack.
+
+---
+
+## Time de Desenvolvimento
+
+| Nome                     | Função |
+| ------------------------ | ------------------------------------------------------------ |
+| **Matheus Kur**          | Suporte no desenvolvimento do Backend e planejamento do projeto |
+| **Pedro Augusto Pereira**| Desenvolvimento do Backend, comunicação com APIs, contêiner Docker e planejamento do projeto |
+| **Gabriel Teiga**        | Desenvolvimento da integração com Slack, liderança do grupo no planejamento do projeto |
+| **Igor Marcel**          | Planejamento e desenvolvimento do Frontend e branding visual do projeto |
+| **Francisco Rotilli**    | Suporte no desenvolvimento do Frontend e planejamento do projeto |
+| **Lucas Pinheiro**       | Desenvolvimento da integração da API com a OpenAI e suporte no planejamento do projeto |
+
+---
+
+## Próximos Passos
+
+- [ ] Completar documentação de execução.
+- [ ] Criar diagramas técnicos.
+- [ ] Definir fluxos de deploy.
+- [ ] Adicionar prints e exemplos.
