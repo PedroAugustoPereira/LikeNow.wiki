@@ -10,7 +10,7 @@ Funcionalidades principais:
 - Bot de mensagens no Slack para interação.
 - Sistema web para gerenciamento e visualização de feedbacks.
 
-![Insira aqui uma imagem do fluxo geral do sistema](./imagens/fluxo-geral.png)
+(https://raw.githubusercontent.com/PedroAugustoPereira/LikeNow/refs/heads/main/wikiImages/1.jpeg)
 
 ---
 
